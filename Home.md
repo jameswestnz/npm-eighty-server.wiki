@@ -11,3 +11,4 @@ So my current requirements are:
 - Reverse proxy
 - Direct file serving
 - Hooks - think auto app/service starting on request or service restart, child worker restart on config change, etc
+- Logging - needs to be global logging, but also hooks for an apps config to write it's own config etc.
